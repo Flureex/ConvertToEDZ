@@ -1,0 +1,25 @@
+# Build outputs & executables (upload .exe files to GitHub Releases instead)
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.lnk
+
+# Downloaded external engines (auto-downloaded by ConvertToEDZO into %LOCALAPPDATA%\ConvertToEDZO\tools)
+tools/
+**/tools/
+
+# Mobile project (excluded from this Windows-only repository)
+ConvertToEDZ_Mobile/
+
+# IDE & OS files
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+scratch/
