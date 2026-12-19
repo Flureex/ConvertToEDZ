@@ -1,6 +1,18 @@
 # ConvertToEDZ Suite (Windows)
 
-> **[🇬🇧 English](#-english)** | **[🇹🇷 Türkçe](#-türkçe)**
+> **[🇬🇧 English](#-english)** | **[🇹🇷 Türkçe](#-türkçe)** | **[📸 Screenshots](#-screenshots--ekran-görüntüleri)**
+
+---
+
+## 📸 Screenshots / Ekran Görüntüleri
+
+| ConvertToEDZ (Home) | ConvertToEDZ (Batch Queue) |
+| :---: | :---: |
+| ![ConvertToEDZ Home](screenshots/edz_home.png) | ![ConvertToEDZ Queue](screenshots/edz_queue.png) |
+
+| ConvertToEDZO (Home) | ConvertToEDZO (Duration & Trim) |
+| :---: | :---: |
+| ![ConvertToEDZO Home](screenshots/edzo_home.png) | ![ConvertToEDZO Queue](screenshots/edzo_queue.png) |
 
 ---
 
